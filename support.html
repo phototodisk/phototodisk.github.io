@@ -5,46 +5,96 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Help – PhotoToDisk</title>
 <meta name="description" content="Copy your iPhone’s original photos and videos to a USB‑C drive, sorted by year and month. No accounts, no cloud, and nothing is ever deleted.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eaf4f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1418" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Help – PhotoToDisk">
+<meta property="og:description" content="Copy your iPhone’s original photos and videos to a USB‑C drive, sorted by year and month. No accounts, no cloud, and nothing is ever deleted.">
+<meta property="og:image" content="https://phototodisk.github.io/icon-512.png">
+<link rel="canonical" href="https://phototodisk.github.io/support.html">
+<link rel="alternate" hreflang="en" href="https://phototodisk.github.io/support.html">
+<link rel="alternate" hreflang="es" href="https://phototodisk.github.io/es/support.html">
+<link rel="alternate" hreflang="fr" href="https://phototodisk.github.io/fr/support.html">
+<link rel="alternate" hreflang="de" href="https://phototodisk.github.io/de/support.html">
+<link rel="alternate" hreflang="pt-BR" href="https://phototodisk.github.io/pt/support.html">
+<link rel="alternate" hreflang="x-default" href="https://phototodisk.github.io/support.html">
 <link rel="icon" href="/icon-180.png">
 <link rel="apple-touch-icon" href="/icon-180.png">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=4e5e8dbd">
 </head>
-<body>
-<header class="top">
-<a class="brand" href="/"><img src="/icon-180.png" alt=""> PhotoToDisk</a>
-<nav><a href="/support.html">Help</a><a href="/privacy.html">Privacy policy</a></nav>
+<body class="page-support">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar">
+<a class="brand" href="/"><img src="/icon-180.png" alt="" width="36" height="36"><span>PhotoToDisk</span></a>
+<nav class="site-nav" aria-label="Site">
+<a href="/support.html" aria-current="page">Help</a>
+<a class="wide-only" href="/privacy.html">Privacy policy</a>
+<details class="lang-menu">
+<summary aria-label="Language: English"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.8 5.7 3.8 9s-1.2 6.3-3.8 9c-2.6-2.7-3.8-5.7-3.8-9S9.4 5.7 12 3z"/></svg><span>EN</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+<ul>
+<li><a href="/support.html" lang="en" hreflang="en" aria-current="true">English</a></li>
+<li><a href="/es/support.html" lang="es" hreflang="es">Español</a></li>
+<li><a href="/fr/support.html" lang="fr" hreflang="fr">Français</a></li>
+<li><a href="/de/support.html" lang="de" hreflang="de">Deutsch</a></li>
+<li><a href="/pt/support.html" lang="pt-BR" hreflang="pt-BR">Português</a></li>
+</ul>
+</details>
+</nav>
+</div>
 </header>
-<main>
+<main id="content">
+<section class="doc-head">
+<div class="wrap narrow">
 <h1>PhotoToDisk Help</h1>
-<h2>What drive do I need?</h2>
-<p>A drive or USB stick that the iPhone shows in the Files app. A USB‑C SSD formatted as exFAT works best. NTFS drives do not work, because the iPhone cannot write to them. With FAT32, videos over 4 GB fail.</p>
-<h2>The drive does not show up.</h2>
-<p>Check that it appears in the iPhone's Files app. Some spinning hard drives need more power than the iPhone provides: try a powered adapter.</p>
-<h2>Can I back up to my computer instead of a drive?</h2>
-<p>Yes. Share a folder on your computer over your network, add it in the Files app with "Connect to Server", and choose it in the app. The computer must stay on while copying.</p>
-<h2>How long does it take?</h2>
-<p>It depends on how much there is and where the originals are. If they are in iCloud they have to be downloaded over Wi‑Fi, which is the slowest part. The app shows the speed and the time left, and you can spread the backup over several days.</p>
-<h2>Do I have to keep the iPhone on?</h2>
-<p>Yes. While it copies, the app must be open and the iPhone on and unlocked. Keep it with you and, for long backups, plugged into power.</p>
-<h2>When can I unplug the drive?</h2>
-<p>When the app says so: between batches, when paused, or after finishing. Unplugging while it is writing can damage the drive.</p>
-<h2>Does the app delete photos from my iPhone?</h2>
-<p>No. Never. It only reads your photo library. It does not delete or replace files on the drive either.</p>
-<h2>I got a new iPhone. Do I have to copy everything again?</h2>
-<p>No. The list of what has been copied is stored on the drive itself. Connect the drive to the new iPhone, choose the same folder, and the app will know what is missing.</p>
-<h2>I see &quot;name conflicts&quot;.</h2>
-<p>A file with the same name and different content was already on the drive. Your copy was saved under another name and nothing was lost. On that screen you can see both files and decide.</p>
-<h2>Is the backup protected?</h2>
-<p>The backup on the drive is not encrypted: anyone who has the drive can see the photos. Keep it somewhere safe and, if you can, keep a second drive in another place.</p>
-<h2>How do I change the language?</h2>
-<p>In the app, Settings › Language. Close the app and open it again.</p>
-<h2>Something is not working.</h2>
-<p>In the app, go to Settings › Advanced › "Share diagnostic report" and send it to phototodisk@proton.me with a description of what happened. The report includes the names of files that failed; it does not include your photos.</p>
-<h2>Contact</h2><p><a href="mailto:phototodisk@proton.me">phototodisk@proton.me</a></p>
-<footer>
-<p class="langs"><a href="/support.html" lang="en">English</a> <a href="/es/support.html" lang="es">Español</a> <a href="/fr/support.html" lang="fr">Français</a> <a href="/de/support.html" lang="de">Deutsch</a> <a href="/pt/support.html" lang="pt">Português</a></p>
-<p>© 2026 PhotoToDisk</p>
-</footer>
+</div>
+</section>
+<section class="doc-body">
+<div class="wrap narrow">
+<div class="faq">
+<details class="question"><summary><span>What drive do I need?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="answer"><p>A drive or USB stick that the iPhone shows in the Files app. A USB‑C SSD formatted as exFAT works best. NTFS drives do not work, because the iPhone cannot write to them. With FAT32, videos over 4 GB fail.</p></div></details>
+<details class="question"><summary><span>The drive does not show up.</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="answer"><p>Check that it appears in the iPhone's Files app. Some spinning hard drives need more power than the iPhone provides: try a powered adapter.</p></div></details>
+<details class="question"><summary><span>Can I back up to my computer instead of a drive?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="answer"><p>Yes. Share a folder on your computer over your network, add it in the Files app with "Connect to Server", and choose it in the app. The computer must stay on while copying.</p></div></details>
+<details class="question"><summary><span>How long does it take?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="answer"><p>It depends on how much there is and where the originals are. If they are in iCloud they have to be downloaded over Wi‑Fi, which is the slowest part. The app shows the speed and the time left, and you can spread the backup over several days.</p></div></details>
+<details class="question"><summary><span>Do I have to keep the iPhone on?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="answer"><p>Yes. While it copies, the app must be open and the iPhone on and unlocked. Keep it with you and, for long backups, plugged into power.</p></div></details>
+<details class="question"><summary><span>When can I unplug the drive?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="answer"><p>When the app says so: between batches, when paused, or after finishing. Unplugging while it is writing can damage the drive.</p></div></details>
+<details class="question"><summary><span>Does the app delete photos from my iPhone?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="answer"><p>No. Never. It only reads your photo library. It does not delete or replace files on the drive either.</p></div></details>
+<details class="question"><summary><span>I got a new iPhone. Do I have to copy everything again?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="answer"><p>No. The list of what has been copied is stored on the drive itself. Connect the drive to the new iPhone, choose the same folder, and the app will know what is missing.</p></div></details>
+<details class="question"><summary><span>I see "name conflicts".</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="answer"><p>A file with the same name and different content was already on the drive. Your copy was saved under another name and nothing was lost. On that screen you can see both files and decide.</p></div></details>
+<details class="question"><summary><span>Is the backup protected?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="answer"><p>The backup on the drive is not encrypted: anyone who has the drive can see the photos. Keep it somewhere safe and, if you can, keep a second drive in another place.</p></div></details>
+<details class="question"><summary><span>How do I change the language?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="answer"><p>In the app, Settings › Language. Close the app and open it again.</p></div></details>
+<details class="question"><summary><span>Something is not working.</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="answer"><p>In the app, go to Settings › Advanced › "Share diagnostic report" and send it to <a href="mailto:phototodisk@proton.me">phototodisk@proton.me</a> with a description of what happened. The report includes the names of files that failed; it does not include your photos.</p></div></details>
+</div>
+<section class="contact-card" aria-labelledby="contact-title">
+<div class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7.5 8 6 8-6"/></svg></div>
+<div>
+<h2 id="contact-title">Contact</h2>
+<p>Can’t find the answer? Write to us.</p>
+<p class="contact-link"><a href="mailto:phototodisk@proton.me">phototodisk@proton.me</a></p>
+</div>
+</section>
+</div>
+</section>
+
 </main>
+<footer class="site-footer">
+<div class="wrap">
+<nav class="foot-langs" aria-label="Language">
+<a href="/support.html" lang="en" hreflang="en" aria-current="true">English</a>
+<a href="/es/support.html" lang="es" hreflang="es">Español</a>
+<a href="/fr/support.html" lang="fr" hreflang="fr">Français</a>
+<a href="/de/support.html" lang="de" hreflang="de">Deutsch</a>
+<a href="/pt/support.html" lang="pt-BR" hreflang="pt-BR">Português</a>
+</nav>
+<nav class="foot-links" aria-label="Site">
+<a href="/">Home</a>
+<a href="/support.html">Help</a>
+<a href="/privacy.html">Privacy policy</a>
+<a href="mailto:phototodisk@proton.me">Contact</a>
+</nav>
+<p class="copyright">© 2026 PhotoToDisk</p>
+</div>
+</footer>
 </body>
 </html>
